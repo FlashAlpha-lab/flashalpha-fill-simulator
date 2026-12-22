@@ -3,7 +3,7 @@
 Realistic limit-order fill simulator for options credit/debit spreads.
 
 > Realistic fills are where most options backtests lie to you. This simulator is
-> calibrated against the **FlashAlpha Historical API** (Alpha tier) so your
+> calibrated against the **FlashAlpha Historical API** (Growth tier and above) so your
 > backtested fills match what actually traded.
 > Background: [Fill model is the edge](https://flashalpha.com/articles/vrp-backtest-fill-model-is-the-edge?utm_source=github&utm_medium=readme&utm_campaign=repo-flashalpha-fill-simulator)
 
@@ -231,8 +231,8 @@ calculator and stock quotes. Paid tiers add:
 
 - **DEX, VEX (vanna) and CHEX (charm) exposure, plus max pain** — from the **Basic tier**
   ($79/mo), with ETF and index symbols.
-- **Full-chain GEX, 0DTE and flow analytics** — from the **Growth tier** ($299/mo).
-- **Point-in-time replay since 2017, SVI vol surfaces, VRP analytics, higher-order Greeks**,
+- **Full-chain GEX, 0DTE, flow analytics and the last 12 months of historical replay** — from the **Growth tier** ($299/mo).
+- **The full point-in-time archive since 2017, SVI vol surfaces, VRP analytics, higher-order Greeks**,
   unlimited — the **Alpha tier** ($1,499/mo). FlashAlpha is one of the only
   public APIs publishing aggregate vanna and charm exposure across the full universe, with
   no look-ahead and no training-serving skew.
